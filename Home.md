@@ -14,6 +14,6 @@ Currently it's promising prototype hardware with these parts:
 * Handlebar LED's**
 * Handlebar vibration motors**
 
-BUT! What to make with it? As often the case we started with cool hardware and now are dreaming about software :-) So: 
+BUT! What to make with it? As often the case we started with cool hardware and now are dreaming about software :-) So please add [[features]]!
 
 **: Planned.
