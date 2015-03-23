@@ -9,3 +9,5 @@ Features waiting for a champion:
 * Tracking of stolen bikes
 * Notification if colleague is close
 * BIG-data about traffic/road condition per town
+
+### (please add!)
