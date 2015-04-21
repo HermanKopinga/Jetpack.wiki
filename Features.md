@@ -1,5 +1,5 @@
 Features with somebody working on it:
-* Basic GPS tracking online (Herman)
+* Basic GPS bike tracking online/smartphone (Herman)
 * Automatic bikelight (Herman)
 
 Features waiting for a champion:
