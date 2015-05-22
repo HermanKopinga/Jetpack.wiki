@@ -4,3 +4,6 @@ Main parts and rough price:
 * Bluetooth Low Energy Nordic Semiconductor [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001) €4
 * Accelerometer ST [LSM9DS0](http://www.st.com/web/en/catalog/sense_power/FM89/SC1448/PF258556) €6
 * Microcontroller Teensy 3.1 (With Freescale MK20DX256VLH7) €20
+* OLED €10
+* Led driver (or apa102) €2
+* Leds 8 ws2812 €2
