@@ -7,4 +7,4 @@ Main parts and rough price:
 * OLED 1,5inch €9
 * Led driver (or apa102) €2
 * Leds 8 ws2812 €2
-* PCB €4
+* Printed Circuit Board €4
