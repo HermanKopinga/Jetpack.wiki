@@ -3,6 +3,7 @@ Main parts and rough price:
 * GPRS SIMCom [SIM800L](http://wm.sim.com/producten.aspx?id=1057) (link is to SIM800H) €10
 * Bluetooth Low Energy Nordic Semiconductor [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001) €4
 * Accelerometer ST [LSM9DS0](http://www.st.com/web/en/catalog/sense_power/FM89/SC1448/PF258556) €6
+* Accelerometer ST [LSM9DS1](http://www.st.com/web/catalog/sense_power/FM89/SC1448/PF259998) €5 (alternative)
 * Microcontroller [Teensy](http://www.pjrc.com/store/teensy31.html) 3.1 (With Freescale MK20DX256VLH7) €20
 * OLED 1,5inch €9
 * Led driver (or apa102) €2
