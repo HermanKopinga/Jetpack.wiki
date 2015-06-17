@@ -9,6 +9,5 @@ Main parts and rough price:
 * Accelerometer ST [LSM9DS1](http://www.st.com/web/catalog/sense_power/FM89/SC1448/PF259998) €5 (alternative, cheaper & smaller)
 * Microcontroller [Teensy](http://www.pjrc.com/store/teensy31.html) 3.1 (With Freescale MK20DX256VLH7) €20
 * OLED 1,5inch €9
-* Led driver (or apa102) €2
-* Leds 8 ws2812 €2
-* Printed Circuit Board €4
+* Led 8*apa102rgb €2
+* Printed Circuit Board €2
