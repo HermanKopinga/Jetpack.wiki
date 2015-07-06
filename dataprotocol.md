@@ -17,4 +17,4 @@ version\n
 
 %sensor\n
 
-%variablevalue semicolon seperated.
+%variable1value;%variable2value\n
