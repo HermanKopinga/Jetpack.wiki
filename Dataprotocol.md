@@ -16,5 +16,4 @@ String format:
 version\n
 
 %sensor\n
-
 %variable1value;%variable2value\n
