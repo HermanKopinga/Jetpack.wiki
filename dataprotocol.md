@@ -12,6 +12,9 @@
 |||temperature|
 
 String format:
+
 version\n
+
 %sensor\n
+
 %variablevalue semicolon seperated.
