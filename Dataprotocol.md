@@ -18,3 +18,5 @@ version\n
 %sensor\n
 
 %variable1value;%variable2value\n
+
+Some sort of encryption is needed with a shared secret to keep the public internet from spoofing.
